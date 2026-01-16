@@ -9,5 +9,8 @@ wheels/
 # Virtual environments
 .venv
 
+# report
+report.csv
+
 # Env files
 .env
